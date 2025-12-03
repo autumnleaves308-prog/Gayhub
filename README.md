@@ -1,2 +1,2 @@
-# Gayhub
+# Ghub
 Mark something useful
